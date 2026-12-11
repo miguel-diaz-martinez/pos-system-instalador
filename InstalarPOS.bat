@@ -73,8 +73,8 @@ $OrigenBat = $OrigenBat.Trim().Trim('"').TrimEnd('\')
 # (sin la carpeta al lado): son unos 90 KB de configuracion, sin codigo fuente.
 # El programa en si viaja aparte, ya construido, en la imagen de $Imagen: por
 # eso el repositorio del codigo puede seguir siendo privado.
-$UrlDescarga = "https://github.com/migueleliclaude-byte/pos-system-instalador/archive/refs/heads/main.zip"
-$Imagen = "ghcr.io/migueleliclaude-byte/pos-system"
+$UrlDescarga = "https://github.com/miguel-diaz-martinez/pos-system-instalador/archive/refs/heads/main.zip"
+$Imagen = "ghcr.io/miguel-diaz-martinez/pos-system"
 $CarpetaDestino = "C:\pos-system"
 $Puerto = 8000
 
